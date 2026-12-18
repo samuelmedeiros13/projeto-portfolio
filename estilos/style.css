@@ -36,6 +36,9 @@ header {
   display: flex;
   justify-content: flex-end;
   align-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 3;
 }
 
 #menu ul {
@@ -88,7 +91,7 @@ main {
 #ficha h1 {
   color: var(--destaque);
   margin: 15px 0;
-  font-size: 1.5em;
+  font-size: 1.9em;
   text-align: left;
   text-align: center;
 }
